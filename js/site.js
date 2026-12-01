@@ -30,7 +30,7 @@
     { heading: 'Visit',       links: [['Sundays', 'visit.html'], ['Plan your visit', 'visit.html'], ['What to expect', 'visit.html'], ['Contact', 'contact.html']] },
     { heading: 'Get Involved',links: [['Connect', 'connect.html'], ['Next Steps', 'next-steps.html'], ['Small Groups', 'small-groups.html'], ['Dream Teams', 'dream-teams.html'], ['Bible School', 'bible-school.html']] },
     { heading: 'Family',      links: [['Kids For Christ', 'kids.html'], ['Youth United', 'youth.html'], ['Young Adults Connect', 'young-adults.html'], ['Legacy Team', 'legacy.html'], ['Events', 'events.html'], ['Testimonies', 'testimonies.html']] },
-    { heading: 'Generosity',  links: [['Tithes & Offerings', 'give.html'], ['Building Fund', 'give.html'], ['Apostolic Fund', 'give.html'], ['Bible School Fund', 'give.html']] },
+    { heading: 'Generosity',  links: [['Sow Into the Vision', 'give.html#sow-into-the-vision'], ['Tithes & Offerings', 'give.html'], ['Building Fund', 'give.html'], ['Apostolic Fund', 'give.html'], ['Bible School Fund', 'give.html']] },
   ];
 
   // ── Arrow SVG ───────────────────────────────────────────────────
@@ -165,11 +165,9 @@
               129, 12th Avenue, Edenvale, 1609<br>
               Gauteng, South Africa<br>
               <a href="mailto:info@newlifeunited.co.za" style="color:inherit">info@newlifeunited.co.za</a><br>
-              WhatsApp <a href="https://wa.me/27780002965" style="color:inherit">078 000 2965</a>
+              Fatima De Nobrega · <a href="tel:+27763219454" style="color:inherit">+27 76 321 9454</a>
             </div>
             <div class="footer-socials">
-              <a href="#" class="footer-social" aria-label="Facebook" data-crm-social="facebook">f</a>
-              <a href="#" class="footer-social" aria-label="Instagram" data-crm-social="instagram">ig</a>
               <a href="#" class="footer-social" aria-label="YouTube" data-crm-social="youtube">yt</a>
               <a href="#" class="footer-social" aria-label="Spotify" data-crm-social="spotify">s</a>
             </div>
@@ -368,7 +366,7 @@
             errEl.style.cssText = 'margin-top:14px;padding:12px 16px;border:1px solid #e74c3c;color:#e74c3c;font-size:14px;background:rgba(231,76,60,.08)';
             form.appendChild(errEl);
           }
-          errEl.textContent = "Couldn't send right now. Please try again, or call us on 078 000 2965.";
+          errEl.textContent = "Couldn't send right now. Please try again, or call Fatima De Nobrega on +27 76 321 9454.";
           return;
         }
 
