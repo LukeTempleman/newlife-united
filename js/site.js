@@ -384,6 +384,26 @@
     });
   }
 
+  // ── Date-limited notices ─────────────────────────────────────────
+  // data-show-until="YYYY-MM-DD" → removed from that date onwards.
+  // data-show-from="YYYY-MM-DD"  → kept hidden until that date, then shown.
+  // Dates are South African (UTC+2, no daylight saving), so a notice
+  // switches over at midnight in Edenvale whatever the visitor's timezone.
+  function applyDateLimits() {
+    const today = new Date(Date.now() + 2 * 60 * 60 * 1000).toISOString().slice(0, 10);
+    document.querySelectorAll('[data-show-until]').forEach(function (el) {
+      if (today >= el.getAttribute('data-show-until')) el.remove();
+    });
+    document.querySelectorAll('[data-show-from]').forEach(function (el) {
+      if (today < el.getAttribute('data-show-from')) el.remove();
+      else el.hidden = false;
+    });
+  }
+  // Run straight away (this script sits at the end of <body>) so an expired
+  // notice never flashes on screen.
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', applyDateLimits);
+  else applyDateLimits();
+
   // ── Init ─────────────────────────────────────────────────────────
   document.addEventListener('DOMContentLoaded', function () {
     const page = document.body.dataset.page || 'index';

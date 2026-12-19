@@ -256,7 +256,8 @@
       <input name="phone" placeholder="Phone (optional)" class="input-field">
       <select name="service" class="input-field" style="background:var(--ink)">
         <option value="sun-9am">Sunday 09:00 — Sunday Service</option>
-        <option value="wed-prayer">Wednesday 18:00 — Prayer Night</option>
+        <option value="wed-prayer" data-show-until="2027-01-13">Wednesday 18:00 — Prayer Night (resumes 13 January)</option>
+        <option value="wed-prayer" data-show-from="2027-01-13" hidden>Wednesday 18:00 — Prayer Night</option>
       </select>
       <input name="party_size" type="number" min="1" placeholder="How many in your party?" class="input-field">
       <textarea name="notes" rows="3" placeholder="Anything we should know? (kids, mobility, language, etc.)" class="input-field"></textarea>
@@ -316,6 +317,6 @@
 
 <div id="site-footer"></div>
 <script src="js/crm.js?v=8"></script>
-<script src="js/site.js?v=10"></script>
+<script src="js/site.js?v=12"></script>
 </body>
 </html>
